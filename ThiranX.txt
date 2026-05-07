@@ -1,0 +1,87 @@
+Title: ThiranX
+
+Tech stack : Java, Mysql
+
+Duration: 1 Month
+
+Team Size: 1 Member
+
+Core Features
+
+Authentication:
+
+Employee account creation
+
+Role based access control (Manager/Employee)
+
+User Login System
+
+Manager Functionality:
+
+View all employee deytails
+
+Set task priority ( P1/P2/P3 )
+
+task assignment to their team mates
+
+Status of their teammates ( To-Do/  Inprogress/ Completed )
+
+Generate Report of the employee work
+
+Employee Functionality:
+
+View assigned tasks
+
+Categorized task lists:
+
+To-Do Tasks
+
+Current Tasks
+
+Completed tasks
+
+Update task status
+
+Receive task notifications
+
+Model Classes: (For ORM (Database’s Table) & UI/Business Login)
+
+Employee
+
+employeeID: int
+
+name: String
+
+email: String
+
+dob: String
+
+mobileNo: String
+
+role: Enum
+
+reportingTo: String
+
+password: String
+
+Task
+
+taskID: int
+
+taskTitle: String
+
+description: String
+
+assignedBy: int
+
+assignedTo: int
+
+priority: Enum -P1,P2,P3
+
+createdTime: Long
+
+dueDate: Long
+
+completedTime: Long
+
+status: inProgress/Completed/Unassigned/open/Cancelled/Hold/Reopen
